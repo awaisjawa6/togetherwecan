@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#092d25">
+    <title>TogetherWeCan | Make a Difference</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/css/intlTelInput.min.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#" class="brand">
+            <div class="brand-mark">
+    <img src="images/logo.png" alt="TogetherWeCan Logo">
+</div>
+        </a>
+        <a href="#contribute" class="header-button">Contribute Now</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">TOGETHER, WE CAN MAKE A DIFFERENCE</span>
+                <h1>A Little Help.<br><span>A Big Difference.</span></h1>
+                <p>
+                    Every contribution, no matter how small, can bring hope
+                    and create a positive change. Be a part of something meaningful.
+                </p>
+                <a href="#contribute" class="primary-button">
+                    Make a Contribution <span>→</span>
+                </a>
+                <div class="trust-note">♥ Every contribution matters</div>
+            </div>
+
+            <div class="poster-card">
+                <div class="poster-inner">
+                    <span class="poster-top">TOGETHER WE CAN</span>
+                    <div class="poster-symbol">♥</div>
+                    <h2>Give Hope.<br>Share Kindness.</h2>
+                    <div class="poster-line"></div>
+                    <p>Your kindness can change someone's tomorrow.</p>
+                    <span class="poster-bottom">EVERY ACT OF KINDNESS COUNTS</span>
+                </div>
+            </div>
+        </section>
+
+        
+<section class="message-section">
+    <span class="section-kicker">A LITTLE KINDNESS GOES A LONG WAY</span>
+
+    <h2>
+        Together, We Can Make
+        <br>
+        <span>Lives Better.</span>
+    </h2>
+
+    <p>
+        Sometimes, the smallest act of kindness can bring the biggest smile.
+        Your contribution can help create hope, support someone in need,
+        and remind them that they are not alone.
+    </p>
+
+    <strong class="message-highlight">
+        Every contribution matters. Every kind heart makes a difference.
+    </strong>
+</section>
+
+
+        <section class="contribution-section" id="contribute">
+            <div class="section-heading">
+                <span class="section-kicker">BE A PART OF THE CHANGE</span>
+                <h2>Make Your <span>Contribution</span></h2>
+                <p>Enter your details below after making your payment.</p>
+            </div>
+
+            <div class="contribution-layout">
+
+                <div class="payment-card">
+                    <span class="card-kicker">PAYMENT INFORMATION</span>
+                    <h3>Choose your payment method</h3>
+                    <p class="card-description">
+                        Transfer your contribution using one of the
+                        payment methods listed below.
+                    </p>
+
+                    <div class="payment-method">
+                        <div class="method-icon">
+    <img src="images/islami.png" alt="Islami logo">
+</div>
+                        <div class="payment-details">
+                            <h4>BankIslami</h4>
+                            <p>Account Title: Muhammad Awais</p>
+                            <div class="account-number">
+                                <strong>200358204300001</strong>
+                                <button type="button" class="copy-button"
+                                    onclick="copyAccount('200358204300001', this)">
+                                    Copy Number
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="payment-method">
+                        <div class="method-icon">
+    <img src="images/jazzcash.png" alt="JazzCash logo">
+</div>
+                        <div class="payment-details">
+                            <h4>JazzCash</h4>
+                            <p>Account Title: Tahir Mahmood</p>
+                            <div class="account-number">
+                                <strong>03254592507</strong>
+                                <button type="button" class="copy-button"
+                                    onclick="copyAccount('03254592507', this)">
+                                    Copy Number
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="payment-method">
+                        <div class="method-icon">
+    <img src="images/easypaisa.png" alt="Easypaisa logo">
+</div>
+                        <div class="payment-details">
+                            <h4>Easypaisa</h4>
+                            <p>Account Title: Danial Bin Asim</p>
+                            <div class="account-number">
+                                <strong>03271484200</strong>
+                                <button type="button" class="copy-button"
+                                    onclick="copyAccount('03271484200', this)">
+                                    Copy Number
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+<div class="payment-note">
+    <strong>♥ Every Contribution Matters</strong>
+    <p>
+        Your kindness can bring hope to someone who needs it.
+        Every contribution, big or small, is a meaningful step
+        towards positive change.
+    </p>
+</div>
+
+<div class="payment-note">
+    <strong>✦ A Transparent Process</strong>
+    <p>
+        Every submitted contribution is carefully reviewed
+        before it is marked as verified. Verified records
+        are displayed in our public transparency section.
+    </p>
+</div>
+
+<div class="payment-note">
+    <strong>♥ Together, We Create Hope</strong>
+    <p>
+        Your generosity helps build a community where
+        kindness matters and no good deed goes unnoticed.
+    </p>
+</div>
+
+                </div>
+
+                <div class="form-card">
+                    <span class="card-kicker">CONTRIBUTION FORM</span>
+                    <h3>Submit your details</h3>
+                    <p class="card-description">
+                        Please provide accurate payment information.
+                    </p>
+
+                    <form id="contributionForm">
+                        <label for="name">Your Full Name</label>
+                        <input type="text" id="name" name="name"
+                            placeholder="Enter your name"
+                            maxlength="100" required>
+
+                        <label for="phone">WhatsApp Mobile Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter mobile number"
+                            autocomplete="tel"
+                            required
+                        >
+                        <small>
+                            Select your country and enter your WhatsApp number.
+                        </small>
+
+                        <label for="amount">Contribution Amount (PKR)</label>
+                        <input type="number" id="amount" name="amount"
+                            placeholder="Enter amount"
+                            min="1" step="0.01" required>
+
+                        <label for="method">Payment Method</label>
+                        <select id="method" name="method" required>
+                            <option value="">Select payment method</option>
+                            <option value="Bank Transfer">Bank Transfer</option>
+                            <option value="JazzCash">JazzCash</option>
+                            <option value="Easypaisa">Easypaisa</option>
+                        </select>
+
+                        <label for="proofImage">Payment Screenshot</label>
+
+                        <div class="proof-upload-box">
+                            <input
+                                type="file"
+                                id="proofImage"
+                                name="proofImage"
+                                accept="image/jpeg,image/png,image/webp"
+                                required
+                            >
+
+                            <label for="proofImage" class="proof-upload-area">
+                                <span class="upload-icon">↑</span>
+                                <strong>Upload Payment Screenshot</strong>
+                                <span>Click here to choose your image</span>
+                                <small>JPG, PNG or WEBP · Maximum 5 MB</small>
+                            </label>
+
+                            <div class="proof-preview-area" id="proofPreviewArea" hidden>
+                                <img id="proofPreview" alt="Payment screenshot preview">
+                                <div class="proof-preview-info">
+                                    <span id="proofFileName">Screenshot selected</span>
+                                    <button type="button" id="removeProof">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-button">
+                            Submit Contribution <span>→</span>
+                        </button>
+
+                        <p id="formMessage" class="form-message" role="status"></p>
+                    </form>
+
+                    <div class="privacy-note">
+                        Your submitted details are handled through our
+                        contribution database.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PUBLIC TRANSPARENCY SECTION -->
+        <section class="transparency-section" id="transparency">
+
+            <div class="section-heading">
+                <span class="section-kicker">OPENNESS BUILDS TRUST</span>
+                <h2>Our <span>Transparency</span></h2>
+                <p>
+                    Every verified contribution deserves to be acknowledged.
+                    Explore the contributions that have been reviewed and verified.
+                </p>
+            </div>
+
+            <!-- VERIFIED CONTRIBUTION SUMMARY -->
+            <div class="transparency-stats">
+
+                <div class="transparency-stat-card">
+                    <span class="stat-icon">♥</span>
+                    <span class="stat-label">TOTAL VERIFIED CONTRIBUTIONS</span>
+                    <h3 id="publicTotalAmount">Rs. 0</h3>
+                </div>
+
+                <div class="transparency-stat-card">
+                    <span class="stat-icon">✦</span>
+                    <span class="stat-label">VERIFIED CONTRIBUTORS</span>
+                    <h3 id="publicContributorCount">0</h3>
+                </div>
+
+            </div>
+
+           
+
+            <!-- VERIFIED CONTRIBUTORS TABLE -->
+            <div class="public-contributors-card">
+
+                <div class="public-card-heading">
+                    <span class="card-kicker">COMMUNITY OF KINDNESS</span>
+                    <h3>Verified Contributors</h3>
+                    <p>
+                        This public record displays verified contributions only.
+                        Pending and rejected submissions are not displayed.
+                    </p>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="transparency-table contributors-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Contributor Name</th>
+                                <th>Verified Amount</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="publicContributorsBody">
+                            <tr>
+                                <td colspan="4" class="table-status">
+                                    Loading verified contributions...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="transparency-footnote" id="transparencyMessage">
+                    Only verified contribution records are shown here.
+                </p>
+
+            </div>
+
+        </section>
+
+        
+<!-- COMMUNITY IMPACT SECTION -->
+<section class="impact-section">
+    <div class="impact-container">
+
+        
+
+<div class="impact-image">
+    <img
+        src="images/impact.jpg"
+        alt="Community volunteers working together"
+        loading="lazy"
+    >
+    <span class="photo-caption">
+        A picture of community kindness
+    </span>
+</div>
+
+
+
+        <div class="impact-content">
+            <span class="section-kicker">ONE HEART. ONE KINDNESS.</span>
+
+            <h2>Be the Reason<br>
+                <span>Someone Smiles Today.</span>
+            </h2>
+
+            <p>
+                Behind every act of kindness is a chance to bring comfort,
+                restore hope and remind someone that they are not alone.
+                Together, even small efforts can make a meaningful difference.
+            </p>
+
+            <a href="#contribute" class="primary-button">
+                Be Part of the Change →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+        <section class="closing-section">
+            <div class="closing-heart">♥</div>
+            <h2>Kindness Has the Power<br>to Change Lives.</h2>
+            <p>Thank you for being a part of this journey.</p>
+            <a href="#contribute" class="primary-button">Contribute Today →</a>
+        </section>
+    </main>
+
+    
+<footer class="site-footer">
+    <a href="#" class="brand footer-brand">
+        <span class="brand-mark">
+            <img src="images/logo.png" alt="TogetherWeCan Logo">
+        </span>
+        
+    </a>
+
+    <p>Made with kindness. Every contribution matters.</p>
+
+    <span class="copyright">© 2026 TogetherWeCan</span>
+</footer>
+
+
+    <script>
+        async function copyAccount(number, button) {
+            try {
+                await navigator.clipboard.writeText(number);
+                const originalText = button.textContent;
+                button.textContent = "Copied!";
+                setTimeout(() => {
+                    button.textContent = originalText;
+                }, 1800);
+            } catch (error) {
+                alert("Please copy this number manually: " + number);
+            }
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

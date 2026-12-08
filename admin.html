@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#092d25">
+    <title>Admin Dashboard | TogetherWeCan</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <main class="admin-container">
+
+        <section id="loginSection" class="login-panel">
+            <div class="login-brand">
+                <div class="brand-mark">T</div>
+                <span>Together<span>WeCan</span></span>
+            </div>
+
+            <div class="login-icon">✦</div>
+            <span class="eyebrow">SECURE ADMIN ACCESS</span>
+            <h1>Welcome Back</h1>
+            <p class="login-description">
+                Sign in to manage contributions and payment records.
+            </p>
+
+            <form id="loginForm">
+                <label for="adminEmail">Email Address</label>
+                <input id="adminEmail" type="email" required
+                       placeholder="Enter admin email">
+
+                <label for="adminPassword">Password</label>
+                <input id="adminPassword" type="password" required
+                       placeholder="Enter your password">
+
+                <button id="loginBtn" type="submit">
+                    Sign In to Dashboard <span>→</span>
+                </button>
+
+                <p id="loginMessage" class="message"></p>
+            </form>
+
+            <div class="login-footer">
+                TogetherWeCan · Secure Administration
+            </div>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section id="dashboardSection" hidden>
+
+            <header class="topbar">
+                <div class="brand">
+                    <div class="brand-mark">T</div>
+                    <div>
+                        <h2>Together<span>WeCan</span></h2>
+                        <p>CONTRIBUTION MANAGEMENT</p>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="admin-badge">
+                        <span class="online-dot"></span>
+                        Admin Panel
+                    </span>
+                    <button id="logoutBtn" type="button">
+                        ↗ Logout
+                    </button>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+
+                <div class="welcome-section">
+                    <div>
+                        <span class="eyebrow">OVERVIEW</span>
+                        <h1>Dashboard</h1>
+                        <p>Manage and review all received contributions.</p>
+                    </div>
+                    <div class="welcome-symbol">✦</div>
+                </div>
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <article class="stat-card verified-card">
+                        <div class="stat-top">
+                            <span class="stat-label">VERIFIED AMOUNT</span>
+                            <span class="stat-icon">₨</span>
+                        </div>
+                        <p id="verifiedAmount">Rs. 0</p>
+                        <span class="stat-caption">Successfully verified payments</span>
+                    </article>
+
+                    <article class="stat-card contributors-card">
+                        <div class="stat-top">
+                            <span class="stat-label">VERIFIED CONTRIBUTORS</span>
+                            <span class="stat-icon">♙</span>
+                        </div>
+                        <p id="contributorsCount">0</p>
+                        <span class="stat-caption">Confirmed contributors</span>
+                    </article>
+
+                    <article class="stat-card pending-card">
+                        <div class="stat-top">
+                            <span class="stat-label">PENDING CONTRIBUTIONS</span>
+                            <span class="stat-icon">◷</span>
+                        </div>
+                        <p id="pendingCount">0</p>
+                        <span class="stat-caption">Awaiting payment verification</span>
+                    </article>
+
+                </div>
+
+                <!-- RECORDS -->
+                <section class="records-panel">
+
+                    <div class="records-heading">
+                        <div>
+                            <span class="eyebrow">PAYMENT MANAGEMENT</span>
+                            <h2>All Contributions</h2>
+                            <p>Review submitted payment details and update their status.</p>
+                        </div>
+
+                        <button id="refreshBtn" type="button">
+                            ↻ Refresh Records
+                        </button>
+                    </div>
+
+                    <p id="dashboardMessage" class="message"></p>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <tr>
+    <th>Date</th>
+    <th>Contributor Name</th>
+    <th>WhatsApp Number</th>
+    <th>Contribution Amount</th>
+    <th>Payment Method</th>
+    <th>Status</th>
+    <th>Payment Proof</th>
+    <th>Actions</th>
+</tr>
+                                </tr>
+                            </thead>
+                            <tbody id="recordsBody"></tbody>
+                        </table>
+                    </div>
+
+                    <p id="emptyMessage">No contributions found.</p>
+
+                    <div class="table-footer">
+                        <span>TOGETHERWECAN · CONTRIBUTION RECORDS</span>
+                        <span>All payment statuses require admin review.</span>
+                    </div>
+
+                </section>
+
+                <footer class="dashboard-footer">
+                    <span>© 2026 TogetherWeCan</span>
+                    <span>Made with kindness. Every contribution matters.</span>
+                </footer>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin.js"></script>
+
+</body>
+</html>
